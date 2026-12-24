@@ -6,42 +6,71 @@
 <title>Assassin's Creed Black Flag - RABBIT PLAY</title>
 <style>
 body{margin:0;background:#0f0f1a;color:white;font-family:Arial}
-.anh{width:100%;max-height:320px;object-fit:cover;display:block}
-.box{max-width:620px;margin:0 auto;padding:20px 15px 40px}
+.box{max-width:1000px;margin:0 auto;padding:20px 15px 40px}
+.layout{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:start}
+@media(max-width:800px){.layout{grid-template-columns:1fr}}
 .ve{color:#ffcc00;text-decoration:none}
-h1{font-size:26px}
-.thongtin{color:#aaa}
 .nut{display:block;background:#ff0055;color:white;padding:13px;border-radius:10px;text-align:center;text-decoration:none;margin:10px 0;font-weight:bold}
 .nut2{display:block;background:#2a2a3a;color:white;padding:13px;border-radius:10px;text-align:center;text-decoration:none;margin:10px 0}
 .box-hd{background:#151525;padding:15px;border-radius:12px;line-height:1.7;font-size:14px}
+.banner-game{position:relative;overflow:hidden;display:flex;align-items:center;gap:20px;padding:25px 20px}
+.banner-game::before{content:"";position:absolute;inset:0;background-image:var(--bg);background-size:cover;background-position:center;filter:blur(20px) brightness(0.55);transform:scale(1.2)}
+.banner-game img{position:relative;z-index:2;width:180px;height:180px;object-fit:cover;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.6);flex-shrink:0}
+.banner-info{position:relative;z-index:2;text-align:left;color:white}
+.banner-info h1{margin:0 0 10px;font-size:28px;text-shadow:2px 2px 0 #000}
+.banner-info p{margin:5px 0;color:#ddd}
+@media(max-width:600px){.banner-game{flex-direction:column;text-align:center}.banner-info{text-align:center}.banner-game img{width:150px;height:150px}}
 </style>
 </head>
 <body>
-
-<img class="anh" src="images/black-flag.jpg">
+<div class="banner-game" style="--bg:url('images/black-flag.jpg')">
+<img src="images/black-flag.jpg">
+<div class="banner-info">
+<h1>Assassin's Creed Black Flag Port IOS</h1>
+<p>⭐ Phiêu lưu - Nhập vai</p>
+<p>📱 Port IOS</p>
+</div>
+</div>
 <div class="box">
-  <a class="ve" href="index.html">← Về trang chủ</a>
-  <h1>Assassin's Creed Black Flag Port IOS</h1>
-  <p class="thongtin">⭐ Thể loại: Phiêu lưu - Nhập vai | 📱 Port IOS</p>
-
-  <h3>📥 TẢI GAME</h3>
-  <a class="nut" href="https://ouo.io/EThRoxQ">📦 BASE GAME</a>
-  <a class="nut2" href="https://ouo.io/GtgXki">💾 DATA / UPDATE</a>
-  <a class="nut2" href="https://ouo.io/Q56tTZ">🔑 PRODKEYS</a>
-
-  <h3>📖 MÔ TẢ</h3>
-  <div class="box-hd">
-    Đây là một tựa game hành động phiêu lưu lấy bối cảnh thời kỳ hoàng kim của cướp biển vùng Caribe vào thế kỷ 18. Người chơi sẽ vào vai thuyền trưởng Edward Kenway để khám phá các hòn đảo rộng lớn, tham gia vào những trận hải chiến khốc liệt và thực hiện các nhiệm vụ ám sát lén lút.
-  </div>
-
-  <h3>📖 HƯỚNG DẪN CÀI ĐẶT</h3>
-  <div class="box-hd">
-    <b>Bước 1:</b> Tải hết 3 file game.<br><br>
-    <b>Bước 2:</b> Dùng Esign ký hoặc dùng iLoader hay LiveContainer để cài.<br><br>
-    <b>Bước 3:</b> Cài Game thành công thì bỏ file Data vào thư mục game nằm trong phần Tệp của iPhone.<br><br>
-    <b>Bước 4:</b> Chép file ProdKeys vào đúng thư mục game, nếu game hỏi Keys thì chọn file đó.<br><br>
-    <b>Bước 5:</b> Mở game lên chơi, nếu lỗi thì xóa cache rồi mở lại.
-  </div>
+<a class="ve" href="index.html">← Về trang chủ</a>
+<div class="layout">
+<!-- CỘT TRÁI -->
+<div>
+<h3>📥 TẢI GAME</h3>
+<a class="nut" href="https://ouo.io/EThRoxQ">📦 BASE GAME</a>
+<a class="nut2" href="https://ouo.io/GtgXki">💾 DATA / UPDATE</a>
+<a class="nut2" href="https://ouo.io/Q56tTZ">🔑 PRODKEYS</a>
+<h3>📖 HƯỚNG DẪN CÀI ĐẶT</h3>
+<div class="box-hd">
+<b>Bước 1:</b> Tải hết 3 file game.<br><br>
+<b>Bước 2:</b> Dùng Esign ký hoặc dùng iLoader hay LiveContainer để cài.<br><br>
+<b>Bước 3:</b> Cài Game thành công thì bỏ file Data vào thư mục game nằm trong phần Tệp của iPhone.<br><br>
+<b>Bước 4:</b> Chép file ProdKeys vào đúng thư mục game, nếu game hỏi Keys thì chọn file đó.<br><br>
+<b>Bước 5:</b> Mở game lên chơi, nếu lỗi thì xóa cache rồi mở lại.
+</div>
+</div>
+<!-- CỘT PHẢI -->
+<div>
+<h3>📖 MÔ TẢ</h3>
+<div class="box-hd">
+<b>Assassin's Creed Black Flag</b> là tựa game hành động phiêu lưu lấy bối cảnh thời kỳ hoàng kim của cướp biển vùng Caribe vào thế kỷ 18, nay đã chơi được trên iOS.<br><br>
+Người chơi sẽ vào vai thuyền trưởng Edward Kenway để khám phá các hòn đảo rộng lớn, tham gia vào những trận hải chiến khốc liệt và thực hiện các nhiệm vụ ám sát lén lút.<br><br>
+🔥 <b>Điểm nổi bật:</b><br>
+- Lái tàu Jackdaw bắn pháo, cướp tàu địch, săn kho báu giữa biển<br>
+- Thế giới mở Caribe rộng lớn, tự do đi đâu cũng được<br>
+- Ám sát lén lút, leo trèo, nhảy nóc nhà đúng chất Assassin's Creed<br>
+- Săn cá mập, cá voi, lặn xuống đáy biển tìm xác tàu đắm<br>
+- Cốt truyện cướp biển hay nhất dòng AC<br><br>
+Muốn làm cướp biển thì chơi bản này là đúng bài luôn!
+</div>
+<h3>🎮 GAME LIÊN QUAN</h3>
+<div class="box-hd">
+<a href="game-darksouls.html" style="color:#ffcc00;text-decoration:none">▶ Dark Souls Remastered</a><br><br>
+<a href="game-tears.html" style="color:#ffcc00;text-decoration:none">▶ Zelda Tears of the Kingdom</a><br><br>
+<a href="game-botw.html" style="color:#ffcc00;text-decoration:none">▶ Zelda Breath of the Wild</a>
+</div>
+</div>
+</div>
 </div>
 </body>
 </html>
