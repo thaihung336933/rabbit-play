@@ -6,39 +6,73 @@
 <title>Zelda Tears - RABBIT PLAY</title>
 <style>
 body{margin:0;background:#0f0f1a;color:white;font-family:Arial}
-.anh{width:100%;max-height:320px;object-fit:cover;display:block}
-.box{max-width:620px;margin:0 auto;padding:20px 15px 40px}
+.box{max-width:1000px;margin:0 auto;padding:20px 15px 40px}
+.layout{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:start}
+@media(max-width:800px){.layout{grid-template-columns:1fr}}
 .ve{color:#ffcc00;text-decoration:none}
-h1{font-size:26px}
-.thongtin{color:#aaa}
 .nut{display:block;background:#ff0055;color:white;padding:13px;border-radius:10px;text-align:center;text-decoration:none;margin:10px 0;font-weight:bold}
 .nut2{display:block;background:#2a2a3a;color:white;padding:13px;border-radius:10px;text-align:center;text-decoration:none;margin:10px 0}
 .box-hd{background:#151525;padding:15px;border-radius:12px;line-height:1.7;font-size:14px}
+.banner-game{position:relative;overflow:hidden;display:flex;align-items:center;gap:20px;padding:25px 20px}
+.banner-game::before{content:"";position:absolute;inset:0;background-image:var(--bg);background-size:cover;background-position:center;filter:blur(20px) brightness(0.55);transform:scale(1.2)}
+.banner-game img{position:relative;z-index:2;width:180px;height:180px;object-fit:cover;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.6);flex-shrink:0}
+.banner-info{position:relative;z-index:2;text-align:left;color:white}
+.banner-info h1{margin:0 0 10px;font-size:28px;text-shadow:2px 2px 0 #000}
+.banner-info p{margin:5px 0;color:#ddd}
+@media(max-width:600px){.banner-game{flex-direction:column;text-align:center}.banner-info{text-align:center}.banner-game img{width:150px;height:150px}}
 </style>
 </head>
 <body>
-
-<img class="anh" src="images/The lengend of zelda - Tears of the Kingdom.png">
+<div class="banner-game" style="--bg:url('images/The lengend of zelda - Tears of the Kingdom.png')">
+<img src="images/The lengend of zelda - Tears of the Kingdom.png">
+<div class="banner-info">
+<h1>The Legend of Zelda - Tears of the Kingdom Port IOS</h1>
+<p>⭐ Phiêu lưu - Nhập vai</p>
+<p>📱 Port IOS | 🇻🇳 Có Việt Hóa</p>
+</div>
+</div>
 <div class="box">
-  <a class="ve" href="index.html">← Về trang chủ</a>
-  <h1>The lengend of zelda - Tears of the Kingdom Port IOS</h1>
-  <p class="thongtin">⭐ Thể loại: Phiêu lưu | 📱 Port IOS | 🇻🇳 Có Việt Hóa</p>
-
-  <h3>📥 TẢI GAME</h3>
-  <a class="nut" href="https://ouo.io/GVxu9Hf">📦 BASE GAME</a>
-  <a class="nut2" href="https://ouo.io/9wPzwA">💾 DATA / UPDATE</a>
-  <a class="nut2" href="https://ouo.io/9yQOkh">🇻🇳 VIỆT HÓA</a>
-
-  <h3>📖 HƯỚNG DẪN CÀI ĐẶT</h3>
-  <div class="box-hd">
-    <b>Bước 1:</b> Tải hết 3 file Base + Data + Việt Hóa về.<br><br>
-    <b>Bước 2:</b> Cài NX2Apple qua iLoader hoặc LiveContainer. Không cần cài mở giới hạn RAM, mặc định nó tự mở. Cài qua cách khác phải mở nếu game bị crash.<br><br>
-    <b>Bước 3:</b> Mở NX2Apple lên khi cài xong. Trong NX2Apple đã cài sẵn file Base của game, chỉ cần nhập thư mục chứa Data của game vào là xong.<br><br>
-    <b>Bước 4:</b> Nếu cài qua bất kì cách cài IPA nào, thư mục NX2Apple sẽ nằm trong mục Tệp trên iPhone. Dán thư mục Mod vào: <br>
-    <i>NX2Apple/games/ID game bạn cài/mods</i><br>
-    Nếu cài qua LiveContainer: Nhấn giữ vào app NX2Apple -> Mở thư mục dữ liệu -> Vào Documents rồi dán như trên.<br><br>
-    <b>Bước 5:</b> Mở game lên chơi, nếu lỗi thì xóa cache rồi mở lại.
-  </div>
+<a class="ve" href="index.html">← Về trang chủ</a>
+<div class="layout">
+<!-- CỘT TRÁI -->
+<div>
+<h3>📥 TẢI GAME</h3>
+<a class="nut" href="https://ouo.io/GVxu9Hf">📦 BASE GAME</a>
+<a class="nut2" href="https://ouo.io/9wPzwA">💾 DATA / UPDATE</a>
+<a class="nut2" href="https://ouo.io/9yQOkh">🇻🇳 VIỆT HÓA</a>
+<h3>📖 HƯỚNG DẪN CÀI ĐẶT</h3>
+<div class="box-hd">
+<b>Bước 1:</b> Tải hết 3 file Base + Data + Việt Hóa về.<br><br>
+<b>Bước 2:</b> Cài NX2Apple qua iLoader hoặc LiveContainer. Không cần cài mở giới hạn RAM, mặc định nó tự mở. Cài qua cách khác phải mở nếu game bị crash.<br><br>
+<b>Bước 3:</b> Mở NX2Apple lên khi cài xong. Trong NX2Apple đã cài sẵn file Base của game, chỉ cần nhập thư mục chứa Data của game vào là xong.<br><br>
+<b>Bước 4:</b> Nếu cài qua bất kì cách cài IPA nào, thư mục NX2Apple sẽ nằm trong mục Tệp trên iPhone. Dán thư mục Mod vào:<br>
+<i>NX2Apple/games/ID game bạn cài/mods</i><br>
+Nếu cài qua LiveContainer: Nhấn giữ vào app NX2Apple -> Mở thư mục dữ liệu -> Vào Documents rồi dán như trên.<br><br>
+<b>Bước 5:</b> Mở game lên chơi, nếu lỗi thì xóa cache rồi mở lại.
+</div>
+</div>
+<!-- CỘT PHẢI -->
+<div>
+<h3>📖 MÔ TẢ</h3>
+<div class="box-hd">
+<b>The Legend of Zelda: Tears of the Kingdom</b> là phần tiếp theo của Breath of the Wild, siêu phẩm thế giới mở hay nhất trên Switch, nay đã chơi được trên iOS.<br><br>
+Hyrule lần này không chỉ có mặt đất, mà còn có đảo bay trên trời và vực sâu dưới lòng đất. Link có cánh tay mới, ghép được mọi thứ thành xe, máy bay, robot chiến đấu.<br><br>
+🔥 <b>Điểm nổi bật:</b><br>
+- 3 tầng thế giới: Trời - Đất - Lòng đất, khám phá mỏi chân không hết<br>
+- Ghép đồ Ultrahand: Tự chế xe, thuyền, máy bay, pháo đài di động<br>
+- Hơn 150 đền thờ Shrine + 120 Lightroot dưới vực sâu<br>
+- Đánh Boss Ganondorf cực hoành tráng, cốt truyện hay hơn BOTW<br>
+- Có Việt Hóa, đọc hiểu hết nhiệm vụ<br><br>
+Chơi BOTW đã ghiền, chơi Tears còn ghiền gấp đôi!
+</div>
+<h3>🎮 GAME LIÊN QUAN</h3>
+<div class="box-hd">
+<a href="game-botw.html" style="color:#ffcc00;text-decoration:none">▶ Zelda Breath of the Wild</a><br><br>
+<a href="game-Ocarina.html" style="color:#ffcc00;text-decoration:none">▶ Zelda Ocarina of Time</a><br><br>
+<a href="game-darksouls.html" style="color:#ffcc00;text-decoration:none">▶ Dark Souls Remastered</a>
+</div>
+</div>
+</div>
 </div>
 </body>
 </html>
