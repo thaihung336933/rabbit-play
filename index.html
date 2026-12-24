@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RABBIT PLAY - Kho Game Cua Be Tho</title>
+<style>
+body{margin:0;background:#0f0f1a;color:white;font-family:Arial;text-align:center}
+.banner{width:100%;display:block}
+input{padding:12px;width:85%;max-width:450px;border-radius:25px;border:none;margin:20px auto 10px;display:block;font-size:16px;text-align:center}
+.nut-hd{display:inline-block;background:#ffcc00;color:black;padding:8px 20px;border-radius:20px;text-decoration:none;font-weight:bold;margin:0 10px 10px}
+.danhmuc{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:10px 15px 10px}
+.nut-dm{background:#2a2a3a;color:white;border:none;padding:8px 16px;border-radius:20px;cursor:pointer;font-weight:bold}
+.nut-dm.active{background:#ff0055}
+.games{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;padding:10px 20px 30px}
+.card{background:#1e1e2e;width:260px;border-radius:18px;overflow:hidden;padding-bottom:15px;position:relative}
+.card img{width:100%;height:150px;object-fit:cover;background:#333;display:block}
+.card h3{margin:10px 0 5px;padding:0 10px}
+.card p{color:#aaa;font-size:14px}
+.card a{color:white;text-decoration:none}
+.nut-xem{display:inline-block;background:#ff0055;color:white;padding:8px 22px;border-radius:20px;text-decoration:none;margin-top:10px;font-weight:bold}
+.nhan{position:absolute;top:10px;left:10px;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:bold;z-index:2}
+.hot{background:#ff0055}
+.moi{background:#00cc66}
+.donate{background:#1e1e2e;max-width:500px;margin:0 auto 30px;padding:20px;border-radius:18px}
+.donate img{width:100%;max-width:320px;border-radius:12px;display:block;margin:10px auto;background:white;padding:5px}
+.donate h2{margin:0 0 5px;color:#ffcc00}
+.donate p{color:#aaa;font-size:14px;line-height:1.6}
+.nut-copy{background:#ff0055;color:white;border:none;padding:10px 20px;border-radius:20px;font-weight:bold;cursor:pointer}
+</style>
+</head>
+<body>
+<img id="bannerImg" class="banner" src="banner1.jpg">
+<input type="text" id="timkiem" placeholder="🔍 Tim game..." onkeyup="timGame()">
+<a class="nut-hd" href="huongdan.html">📖 HƯỚNG DẪN CÀI GAME</a>
+
+<div class="danhmuc">
+  <button class="nut-dm active" onclick="locGame('all',this)">🎮 Tất cả</button>
+  <button class="nut-dm" onclick="locGame('hot',this)">🔥 Game Hot</button>
+  <button class="nut-dm" onclick="locGame('moi',this)">🆕 Game Mới</button>
+  <button class="nut-dm" onclick="locGame('phieu-luu',this)">🗺️ Phiêu lưu</button>
+  <button class="nut-dm" onclick="locGame('nhap-vai',this)">⚔️ Nhập vai</button>
+  <button class="nut-dm" onclick="locGame('dua-xe',this)">🏎️ Đua Xe</button>
+  <button class="nut-dm" onclick="locGame('giai-do',this)">🧩 Giải đố</button>
+  <button class="nut-dm" onclick="locGame('doi-khang',this)">🥊 Đối kháng</button>
+</div>
+
+<div class="games" id="list">
+  <!-- 1. A - ASSASSIN -->
+  <div class="card" data-theloai="phieu-luu nhap-vai">
+    <a href="game-blackflag.html"><img src="images/black-flag.jpg"></a>
+    <a href="game-blackflag.html"><h3>Assassin's Creed Black Flag</h3></a>
+    <p>Phiêu lưu - Nhập vai</p>
+    <a class="nut-xem" href="game-blackflag.html">▶ XEM CHI TIẾT</a>
+  </div>
+
+  <!-- 2. B - BURNOUT -->
+  <div class="card" data-theloai="dua-xe">
+    <a href="game-burnout.html"><img src="images/burnout-paradise.jpg"></a>
+    <a href="game-burnout.html"><h3>Burnout Paradise Remastered</h3></a>
+    <p>Đua Xe</p>
+    <a class="nut-xem" href="game-burnout.html">▶ XEM CHI TIẾT</a>
+  </div>
+
+  <!-- 3. C - CAPTAIN TOAD -->
+  <div class="card" data-theloai="giai-do phieu-luu">
+    <a href="game-toad.html"><img src="images/captain.jpg"></a>
+    <a href="game-toad.html"><h3>Captain Toad Treasure Tracker</h3></a>
+    <p>Giải đố - Phiêu lưu</p>
+    <a class="nut-xem" href="game-toad.html">▶ XEM CHI TIẾT</a>
+  </div>
+
+  <!-- 4. D - DARK SOULS - MỚI THÊM -->
+  <div class="card" data-theloai="phieu-luu nhap-vai moi">
+    <span class="nhan moi">🆕 MỚI</span>
+    <a href="game-darksouls.html"><img src="images/darksouls.jpg"></a>
+    <a href="game-darksouls.html"><h3>DARK SOULS™: REMASTERED Port IOS</h3></a>
+    <p>Phiêu lưu - Nhập vai</p>
+    <a class="nut-xem" href="game-darksouls.html">▶ XEM CHI TIẾT</a>
+  </div>
+
+  <!-- 5. D - DRAGON BALL - HOT -->
+  <div class="card" data-theloai="doi-khang hot">
+    <span class="nhan hot">🔥 HOT</span>
+    <a href="game-dragonball.html"><img src="images/dragonball.jpg"></a>
+    <a href="game-dragonball.html"><h3>DRAGON BALL: Sparking! ZERO Port IOS</h3></a>
+    <p>Đối kháng - Hành động</p>
+    <a class="nut-xem" href="game-dragonball.html">▶ XEM CHI TIẾT</a>
+  </div>
+
+  <!-- 6. M - MONSTER HUNTER -->
+  <div class="card" data-theloai="phieu-luu nhap-vai">
+    <a href="game-monsterhunter.html"><img src="images/monsterhunter.jpg"></a>
+    <a href="game-monsterhunter.html"><h3>Monster Hunter Rise Port IOS</h3></a>
+    <p>Phiêu lưu - Nhập vai</p>
+    <a class="nut-xem" href="game-monsterhunter.html">▶ XEM CHI TIẾT</a>
+  </div>
+
+  <!-- 7. T - BOTW -->
+  <div class="card" data-theloai="phieu-luu">
+    <a href="game-botw.html"><img src="images/botw.jpg"></a>
+    <a href="game-botw.html"><h3>The Legend of Zelda Breath of the Wild</h3></a>
+    <p>Phiêu lưu</p>
+    <a class="nut-xem" href="game-botw.html">▶ XEM CHI TIẾT</a>
+  </div>
+
+  <!-- 8. T - OCARINA -->
+  <div class="card" data-theloai="phieu-luu nhap-vai">
+    <a href="game-ocarina.html"><img src="images/ocarina.jpg"></a>
+    <a href="game-ocarina.html"><h3>The Legend of Zelda Ocarina of Time New</h3></a>
+    <p>Phiêu lưu - Nhập vai</p>
+    <a class="nut-xem" href="game-ocarina.html">▶ XEM CHI TIẾT</a>
+  </div>
+
+  <!-- 9. T - TEARS - HOT -->
+  <div class="card" data-theloai="phieu-luu hot">
+    <span class="nhan hot">🔥 HOT</span>
+    <a href="game-tears.html"><img src="images/tears.jpg"></a>
+    <a href="game-tears.html"><h3>The lengend of zelda - Tears of the Kingdom Port IOS</h3></a>
+    <p>Phiêu lưu</p>
+    <a class="nut-xem" href="game-tears.html">▶ XEM CHI TIẾT</a>
+  </div>
+</div>
+
+<div class="donate">
+  <h2>💖 ỦNG HỘ RABBIT PLAY</h2>
+  <p>Ủng hộ mình 1 ly cà phê để mình có động lực up thêm nhiều game mới cho anh em chơi nhé!</p>
+  <img src="images/donate.jpg">
+  <p><b>Ngân hàng:</b> ACB<br><b>STK:</b> <span id="stk">40102167</span><br><b>Chủ TK:</b> LE THAI HUNG</p>
+  <button class="nut-copy" onclick="copySTK()">📋 COPY SỐ TK</button>
+</div>
+
+<script>
+var img = document.getElementById('bannerImg');
+var list = ['banner1.jpg','banner2.jpg','banner3.jpg'];
+var dem = 0;
+setInterval(function(){ dem = (dem + 1) % list.length; img.src = list[dem]; }, 3000);
+function copySTK(){
+  var stk = document.getElementById('stk').innerText;
+  navigator.clipboard.writeText(stk);
+  alert('Đã copy STK: ' + stk);
+}
+var theLoaiHienTai = 'all';
+function locGame(theloai, btn){
+  theLoaiHienTai = theloai;
+  document.querySelectorAll('.nut-dm').forEach(function(b){ b.classList.remove('active'); });
+  btn.classList.add('active');
+  apDungLoc();
+}
+function timGame(){ apDungLoc(); }
+function apDungLoc(){
+  var tuKhoa = document.getElementById('timkiem').value.toLowerCase();
+  var cards = document.querySelectorAll('.card');
+  cards.forEach(function(card){
+    var tenGame = card.querySelector('h3').innerText.toLowerCase();
+    var dungTheLoai = (theLoaiHienTai === 'all' || card.getAttribute('data-theloai').includes(theLoaiHienTai));
+    var dungTuKhoa = tenGame.includes(tuKhoa);
+    if(dungTheLoai && dungTuKhoa){ card.style.display = 'block'; } else { card.style.display = 'none'; }
+  });
+}
+</script>
+</body>
+</html>
